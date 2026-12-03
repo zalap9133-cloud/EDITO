@@ -21,8 +21,8 @@ jobs:
           channel: stable
 
       - name: Create Android project files
-        run: flutter create --platforms=android . 
-     - name: Add Internet Permission
+        run: flutter create --platforms=android .
+      - name: Add Internet Permission
         run: |
           python3 - <<'PY'
           from pathlib import Path
