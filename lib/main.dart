@@ -104,7 +104,7 @@ class _AuthScreenState extends State<AuthScreen> {
             const SizedBox(height: 14),
             _label('Join as'),
             Row(children: [
-              Expanded(child: _roleChoice('Editor', Icons.movie_edit_outlined)),
+              Expanded(child: _roleChoice('Editor', Icons.movie_creation_outlined)),
               const SizedBox(width: 10),
               Expanded(child: _roleChoice('Client', Icons.work_outline)),
             ]),
