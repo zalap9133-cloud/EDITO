@@ -39,7 +39,7 @@ jobs:
               p.write_text(s)
 
           print(p.read_text())
-          PY    
+          PY          
       - name: Install dependencies
         run: flutter pub get
 
